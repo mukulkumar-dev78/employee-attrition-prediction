@@ -2,7 +2,7 @@
 
 Predicting which employees are likely to leave an organisation, and identifying the factors that drive attrition, using the IBM HR Analytics dataset.
 
-**Live demo:** _add your Streamlit Cloud link here_
+**Live demo:** https://employee-attrition-prediction-ddjinxl6us3c9vyzwuw8t9.streamlit.app/
 
 ![App screenshot](assets/app_single_employee.png)
 
