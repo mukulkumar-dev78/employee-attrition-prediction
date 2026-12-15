@@ -1,0 +1,7 @@
+data/*.csv
+__pycache__/
+.ipynb_checkpoints/
+.env
+# The trained app model IS committed so the app can be deployed without the dataset:
+# models/attrition_pipeline.pkl
+models/notebook_pipeline.pkl
